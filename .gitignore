@@ -1,0 +1,40 @@
+# virtual environment
+.venv/
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# dataset
+data/raw/
+data/train/
+data/val/
+data/test/
+
+# trained models
+models/*.pth
+models/*.pt
+
+# temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# notebooks
+.ipynb_checkpoints/
+
+# local test images
+*.png
+*.jpg
+*.jpeg
+
+# reports
+*.docx
+*.pdf

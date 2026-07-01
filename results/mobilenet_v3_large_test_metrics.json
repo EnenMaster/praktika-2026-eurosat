@@ -1,0 +1,7 @@
+{
+    "model": "mobilenet_v3_large",
+    "accuracy": 0.9790123456790123,
+    "precision_macro": 0.9796202717258911,
+    "recall_macro": 0.9777555555555555,
+    "f1_macro": 0.9785179296616171
+}
